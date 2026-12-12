@@ -12,6 +12,23 @@ The pipeline has two stages:
 
 ---
 
+## License
+
+The original code and documentation in this repository are licensed under
+the [Arch Academic Research Only License](LICENSE.txt) for non-commercial
+academic research, teaching, and academic evaluation, subject to its terms.
+
+Commercial use requires a separate written license. Licensing inquiries
+may be submitted through this repository's issue tracker.
+
+Model weights, datasets, and third-party materials are not covered by
+this license unless expressly stated otherwise.
+
+This is a source-available academic license, not an unrestricted
+open-source license.
+
+---
+
 ## Environment
 
 Create a Python 3.9 environment and install the dependencies:
